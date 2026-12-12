@@ -88,7 +88,7 @@ Clothing, Mall of Istanbul, cash payments and female customers drive the largest
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yashchaudhari8262/<your-repo-name>.git
+   git clone https://github.com/yashchaudhari8262/-Retail-Sales-Inventory-Analysis.git
    ```
 2. Install the required libraries:
    ```bash
